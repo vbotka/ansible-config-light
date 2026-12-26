@@ -18,6 +18,8 @@ Major Changes
 
 Minor Changes
 -------------
+* Update ansible-lint configuration.
+* Update README.md
 
 Bugfixes
 --------

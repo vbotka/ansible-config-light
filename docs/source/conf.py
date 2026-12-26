@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-61;8000;1c
+
 import os
 import sys
 sys.path.insert(0, os.path.abspath('.'))
