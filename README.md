@@ -31,7 +31,6 @@ This role has been developed and tested on:
 The `yamllint` utility is used by default to validate assembled data. See the
 variables `cl_assemble_validate` and `cl_handlers_validate` in
 `defaults/main.yml`.
-```
 
 ## License
 
